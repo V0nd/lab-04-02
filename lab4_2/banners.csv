@@ -7,3 +7,4 @@ scanme.nmap.org,80,HTTP,HTTP/1.1 200 OK
 scanme.nmap.org,80,HTTP,HTTP/1.1 200 OK
 scanme.nmap.org,22,SSH,SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13
 scanme.nmap.org,25,SMTP,[Errno 111] Connection refused
+scanme.nmap.org,80,HTTP,HTTP/1.1 200 OK
