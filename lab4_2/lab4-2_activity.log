@@ -1,0 +1,57 @@
+Connected to scanme.nmap.org:22
+Elapsed: 0.14s
+Connected to scanme.nmap.org:80
+Elapsed: 0.14s
+Socket error: [Errno 111] Connection refused
+Elapsed: 0.13s
+Socket error: [Errno 111] Connection refused
+Elapsed: 0.14s
+Socket error: [Errno 111] Connection refused
+Elapsed: 0.14s
+Socket error: [Errno 111] Connection refused
+Elapsed: 0.14s
+
+scanme.nmap.org:22 is OPEN               #open port
+scanme.nmap.org:9999 is CLOSED (refused) #closed port
+scanme.nmap.org:80 is OPEN               #open port
+scanme.nmap.org:443 is CLOSED (refused)  #closed port
+scanme.nmap.org:25 is CLOSED (refused)   #closed port
+scanme.nmap.org:143 is CLOSED (refused)  #closed port
+scanme.nmap.org:563 is CLOSED (refused)  #closed port
+scanme.nmap.org:23 is CLOSED (refused)   #closed port
+scanme.nmap.org:53 is CLOSED (refused)   #closed port
+
+#workers 30, timeout 1.0
+Scan complete in 4.76s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 70, timetou 1.0
+Scan complete in 2.10s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 200, timeout 1.0
+Scan complete in 0.85s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 30, timeout 3.0
+Scan complete in 4.75s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 30, timeout 0.2
+Scan complete in 4.75s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 200, timeout 8.0
+Scan complete in 0.85s — 2 open ports found
+Wrote results to scan_results.json
+
+#workers 200, timeout 0.01
+Scan complete in 0.22s — 0 open ports found
+Wrote results to scan_results.json
+
+#workers 200, timeout 0.1
+Scan complete in 0.62s — 0 open ports found
+Wrote results to scan_results.json
+{'host': '1.1.1.1', 'port': 53, 'reply': '0000818000010006000000000377777706676f6f676c6503636f6d0000010001c00c000100010000012400048efb1e93c00c000100010000012400048efb1e67c00c000100010000012400048efb1e69c00c000100010000012400048efb1e68c00c000100010000012400048efb1e6ac00c000100010000012400048efb1e63', 'elapsed': 0.0030181407928466797}
+
+
